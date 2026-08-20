@@ -1,0 +1,50 @@
+TRANSFORMER-BASED EXPLAINABLE CLINICAL DECISION SUPPORT SYSTEM
+
+Project Title:
+Predicting Cardiovascular Diseases using BEHRT: A Deep Neural Sequence Transduction Model for Electronic Health Records
+
+Developer:
+Onayi T. Chikumo
+
+Supervisor:
+Belinda M. Ndlovu
+
+Description:
+This system is a web-based Clinical Decision Support System (CDSS) developed using ReactJS, FastAPI, Python, and the BEHRT transformer model. The system predicts the risk of Ischaemic Heart Disease and Heart Failure from longitudinal Electronic Health Records and provides explainable predictions using SHAP.
+
+System Requirements:
+
+ Python 3.10 or later
+ Node.js and npm
+ Internet browser (Chrome, Edge, Firefox)
+
+Running the Backend:
+
+1. Open the Backend folder.
+2. Open a terminal in the folder.
+3. Install dependencies:
+   pip install -r requirements.txt
+4. Run:
+   uvicorn main:app --reload
+
+Running the Frontend:
+
+1. Open the Frontend folder.
+2. Open a terminal in the folder.
+3. Install dependencies:
+   npm install
+4. Run:
+   npm start
+
+The application will open in a web browser and communicate with the FastAPI backend.
+
+Project Contents:
+
+Frontend source code
+Backend source code
+Trained BEHRT model
+Documentation
+Dissertation report
+
+Date:
+June 2026

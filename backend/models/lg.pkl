@@ -1,0 +1,9 @@
+€•Î      Œsklearn.multioutput”ŒMultiOutputClassifier”“”)”}”(Œ	estimator”Œsklearn.linear_model._logistic”ŒLogisticRegression”“”)”}”(Œ penalty”Œl2”Œdual”‰Œtol”G?6âëC-ŒC”G?ð      Œ
+fit_intercept”ˆŒintercept_scaling”KŒclass_weight”NŒrandom_state”NŒsolver”Œlbfgs”Œmax_iter”MèŒmulti_class”Œ
+deprecated”Œ verbose”K Œ
+warm_start”‰Œn_jobs”NŒl1_ratio”NŒ_sklearn_version”Œ1.6.1”ubhNŒestimators_”]”(h)”}”(hhh
+‰hG?6âëC-hG?ð      hˆhKhNhNhhhMèhhhK h‰hNhNŒn_features_in_”KŒclasses_”Œjoblib.numpy_pickle”ŒNumpyArrayWrapper”“”)”}”(Œsubclass”Œnumpy”Œ ndarray”“”Œshape”K…”Œorder”hŒdtype”h+Œdtype”“”Œi8”‰ˆ‡”R”(KŒ<”NNNJÿÿÿÿJÿÿÿÿK t”bŒ
+allow_mmap”ˆŒnumpy_array_alignment_bytes”Kubÿÿÿÿÿÿ               •O       Œ n_iter_”h')”}”(h*h-h.K…”h0hh1h3Œi4”‰ˆ‡”R”(Kh7NNNJÿÿÿÿJÿÿÿÿK t”bh9ˆh:Kub ÿÿÿÿÿÿÿ   •O       Œcoef_”h')”}”(h*h-h.KK†”h0hh1h3Œf8”‰ˆ‡”R”(Kh7NNNJÿÿÿÿJÿÿÿÿK t”bh9ˆh:KubÿÿÿGV÷/†”l?•0       Œ
+intercept_”h')”}”(h*h-h.K…”h0hh1hIh9ˆh:Kubÿÿÿÿÿÿÿÿÿÿÿÿÿÿ`KÒ¡—KÀ•{       hhubh)”}”(hhh
+‰hG?6âëC-hG?ð      hˆhKhNhNhhhMèhhhK h‰hNhNh#Kh$h')”}”(h*h-h.K…”h0hh1h6h9ˆh:Kubÿÿÿ               •%       h;h')”}”(h*h-h.K…”h0hh1hAh9ˆh:Kubÿ   •'       hCh')”}”(h*h-h.KK†”h0hh1hIh9ˆh:Kubÿÿÿÿÿÿÿÿÿÿÿ`„ªâ^$y?•%       hKh')”}”(h*h-h.K…”h0hh1hIh9ˆh:Kub	ÿÿÿÿÿÿÿÿÿ½NÜú+ ý¿•{       hhubh)”}”(hhh
+‰hG?6âëC-hG?ð      hˆhKhNhNhhhMèhhhK h‰hNhNh#Kh$h')”}”(h*h-h.K…”h0hh1h6h9ˆh:Kubÿÿÿ               •%       h;h')”}”(h*h-h.K…”h0hh1hAh9ˆh:Kubÿ   •'       hCh')”}”(h*h-h.KK†”h0hh1hIh9ˆh:KubÿÿÿÿÿÿÿÿÿÿÿäÁØM«?•%       hKh')”}”(h*h-h.K…”h0hh1hIh9ˆh:Kub	ÿÿÿÿÿÿÿÿÿÀ¬&òäeÀ•3       hhubeh#Kh$]”(h')”}”(h*h-h.K…”h0hh1h6h9ˆh:Kubÿÿÿÿÿÿÿÿÿÿÿ               •#       h')”}”(h*h-h.K…”h0hh1h6h9ˆh:Kubÿÿÿ               •#       h')”}”(h*h-h.K…”h0hh1h6h9ˆh:Kubÿÿÿ               •       ehhub.
